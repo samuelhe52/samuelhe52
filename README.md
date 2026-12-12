@@ -10,11 +10,11 @@
 
 ### 🚀 Projects
 
-- [Teleport](https://github.com/samuelhe52/Teleport) — iOS location simulation for macOS
 - [AniShelf](https://github.com/samuelhe52/AniShelf) — your digital bookshelf for anime
 - [Kasumi](https://github.com/samuelhe52/Kasumi) — a native iOS Markdown reader and Swift rendering library
+- [Teleport](https://github.com/samuelhe52/Teleport) — iOS location simulation for macOS
 - [Tidemark](https://github.com/samuelhe52/Tidemark) — a macOS companion for monitoring coding agent quotas
-- [codexctl](https://github.com/samuelhe52/codexctl) — drive Codex sessions from the command line, with a Claude Code subagent
+- [codexctl](https://github.com/samuelhe52/codexctl) — let other agents control codex sessions
 
 ### 📬 Find me
 
