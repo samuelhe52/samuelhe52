@@ -14,7 +14,7 @@
 - [Kasumi](https://github.com/samuelhe52/Kasumi) — a native iOS Markdown reader and Swift rendering library
 - [Teleport](https://github.com/samuelhe52/Teleport) — iOS location simulation for macOS
 - [Tidemark](https://github.com/samuelhe52/Tidemark) — a macOS companion for monitoring coding agent quotas
-- [codexctl](https://github.com/samuelhe52/codexctl) — let other agents control codex sessions
+- [thread](https://github.com/samuelhe52/thread) — read, search, and control coding agent sessions
 
 ### 📬 Find me
 
