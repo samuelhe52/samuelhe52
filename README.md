@@ -12,7 +12,7 @@
 
 - [AniShelf](https://github.com/samuelhe52/AniShelf) — A digital bookshelf for your anime: track, organize, and revisit your favorite series.
 - [Kasumi](https://github.com/samuelhe52/Kasumi) — An iOS Markdown reader built on KasumiMarkdown, a Swift package that parses, typesets, and draws Markdown.
-- [Teleport](https://github.com/samuelhe52/Teleport) — Simulate iOS location from your Mac on simulators and iPhones over USB or Wi-Fi, with map picking, a virtual joystick, road routes, and GPX.
+- [Teleport](https://github.com/samuelhe52/Teleport) — Simulate iOS location from your Mac on simulators and iPhones.
 - [thread](https://github.com/samuelhe52/thread) — Read, search, and control Claude Code, Codex, and OMP sessions from one CLI.
 - [Offhand](https://github.com/samuelhe52/Offhand) — A macOS-first voice typing app with local and cloud speech recognition.
 - [SubjectFrame](https://github.com/samuelhe52/SubjectFrame) — Subject-aware aspect-fill cropping and optional caption placement in Swift, powered by Apple Vision.
