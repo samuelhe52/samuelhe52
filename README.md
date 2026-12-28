@@ -1,6 +1,6 @@
 # Hi, I'm Samuel 👋
 
-[![GitHub followers](https://img.shields.io/github/followers/samuelhe52?label=Followers&style=social)](https://github.com/samuelhe52?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/samuelhe52?label=Followers&style=social&v=2)](https://github.com/samuelhe52?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/samuelhe52?affiliations=OWNER%2CCOLLABORATOR&style=social)](https://github.com/samuelhe52?tab=repositories&sort=stargazers)
 
 - 🍎 Swift developer building native apps for Apple platforms
