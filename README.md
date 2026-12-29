@@ -11,7 +11,7 @@
 ### 🚀 Projects
 
 - [agentic-tart](https://github.com/samuelhe52/agentic-tart) — An agent skill and Computer Use MCP bridge for testing apps in macOS VMs with Tart.
-- [FlClash for iOS](https://github.com/samuelhe52/FlClash) — An iOS port of FlClash, the open-source multi-platform proxy client.
+- [FlClash for iOS](https://github.com/samuelhe52/FlClash-iOS) — An iOS port of FlClash, the open-source multi-platform proxy client.
 - [Offhand](https://github.com/samuelhe52/Offhand) — A macOS-first voice typing app with local and cloud speech recognition.
 - [SubjectFrame](https://github.com/samuelhe52/SubjectFrame) — Subject-aware aspect-fill cropping and optional caption placement in Swift, powered by Apple Vision.
 - [thread](https://github.com/samuelhe52/thread) — Read, search, and control Claude Code, Codex, and OMP sessions from one CLI.
