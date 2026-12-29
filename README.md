@@ -10,12 +10,16 @@
 
 ### 🚀 Projects
 
-- [AniShelf](https://github.com/samuelhe52/AniShelf) — A digital bookshelf for your anime: track, organize, and revisit your favorite series.
-- [Kasumi](https://github.com/samuelhe52/Kasumi) — An iOS Markdown reader built on KasumiMarkdown, a Swift package that parses, typesets, and draws Markdown.
-- [Teleport](https://github.com/samuelhe52/Teleport) — Simulate iOS location from your Mac on simulators and iPhones.
-- [thread](https://github.com/samuelhe52/thread) — Read, search, and control Claude Code, Codex, and OMP sessions from one CLI.
+- [agentic-tart](https://github.com/samuelhe52/agentic-tart) — An agent skill and Computer Use MCP bridge for testing apps in macOS VMs with Tart.
+- [FlClash for iOS](https://github.com/samuelhe52/FlClash) — An iOS port of FlClash, the open-source multi-platform proxy client.
 - [Offhand](https://github.com/samuelhe52/Offhand) — A macOS-first voice typing app with local and cloud speech recognition.
 - [SubjectFrame](https://github.com/samuelhe52/SubjectFrame) — Subject-aware aspect-fill cropping and optional caption placement in Swift, powered by Apple Vision.
+- [thread](https://github.com/samuelhe52/thread) — Read, search, and control Claude Code, Codex, and OMP sessions from one CLI.
+- [Kasumi](https://github.com/samuelhe52/Kasumi) — An iOS Markdown reader built on KasumiMarkdown, a Swift package that parses, typesets, and draws Markdown.
+- [Tidemark](https://github.com/samuelhe52/Tidemark) — A macOS companion that lives at the screen's edge and shows your coding agents' quotas.
+- [hashring-rs](https://github.com/samuelhe52/hashring-rs) — Distributed in-memory cache in Rust: consistent hashing, replication for high availability, and online resharding.
+- [Teleport](https://github.com/samuelhe52/Teleport) — Simulate iOS location from your Mac, on simulators and real iPhones over USB or Wi-Fi. Map picking, virtual joystick, road routes, and GPX.
+- [AniShelf](https://github.com/samuelhe52/AniShelf) — A digital bookshelf for your anime: track, organize, and revisit your favorite series.
 
 ### 📬 Find me
 
